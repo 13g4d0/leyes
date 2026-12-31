@@ -9,7 +9,7 @@ bajar() { # carpeta repo commit [rutas...]
   [ $# -gt 0 ] && git -C "$d" sparse-checkout set --no-cone "$@"
   git -C "$d" checkout -q "$([ "${ULTIMO:-}" ] && echo HEAD || echo "$c")"; echo "$d listo"
 }
-bajar lexifina   lexifina/dominican-republic-law          d0650defd693e4f43a5968999066dafa998cc65e
+bajar lexifina   lexifina/dominican-republic-law          22c712632324e7656dea43c05ff82fe135513992
 bajar lawcodex   LawCodex/do                              b4a2c7b24599c13b43d6a8c2b5623275e9678e86
 bajar leydo      ley-do/ley.do                            8fb8511cbbaee3e613ae9daaffca42196fe5f938 '/docs/leyes/' '/docs/decretos/' '/datos/leyes/' '/datos/decretos/'
 bajar lexrd      Angelrmatoz/lexrd-app                    501baf1f634d146cd925f1e236683fa4d062ab8b '/backend/src/main/resources/knowledge-base/'
