@@ -47,3 +47,12 @@ reconstruye leyendo lo que cada ley dice que modifica o deroga.
 
 El modelo A2 tiene 32 eventos para 4 covariables: es exploratorio. El efecto "más artículos tocados, menos recambio" puede ser
 solo el peso de dos o tres grandes reformas. Las categorías "simbólica" y "fiscal" salen de palabras del título.
+
+## Licencia
+
+- **Código** (`src/`, `tests/`, `correr.sh`) y este README: [MIT](LICENSE).
+- **Datos y resultados** (`datos/`, `salidas/`): [CC0 1.0](LICENSE-DATOS), dominio público.
+
+Los textos legales de origen son documentos oficiales de dominio público, publicados por la Consultoría Jurídica del Poder
+Ejecutivo; el corpus es de [lexifina/dominican-republic-law](https://github.com/lexifina/dominican-republic-law) (historia y
+tablas CC0). Solo la Gaceta Oficial impresa es fehaciente.
