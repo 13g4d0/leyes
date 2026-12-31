@@ -32,7 +32,8 @@ def procesar(i):
     tit = R.plegar(str(N.titulo[i]))
     for t in T[i].values():
         for _, _, d in R.menciones(t, f, res):
-            if d != i: citas[i, d] += 1
+            if d != i and not (d[-4:].isdigit() and int(d[-4:]) > int(f[:4])):   # nadie cita el futuro
+                citas[i, d] += 1
         hist += [(i, a, b) for a, b in R.historial(t, f, res)]
     if N.tipo[i] == "ley":
         tm = R.menciones(tit, f, res)
@@ -55,9 +56,18 @@ def procesar(i):
 
 
 citas, evs, hist, dud = Counter(), [], [], 0
-with get_context("fork").Pool(min(4, cpu_count())) as pool:
+with get_context("fork").Pool(cpu_count()) as pool:
     for c, e, h, x in pool.imap(procesar, list(T), chunksize=50):
         citas.update(c); evs += e; hist += h; dud += x
+# segunda copia (LawCodex) de leyes que ya tenemos: mide si dos digitalizaciones dan los mismos eventos
+alt = []
+for l in open(D / "textos_alt.jsonl"):
+    r = json.loads(l); i = r["id"]
+    for k, t in r["arts"].items():
+        if k != "preambulo":
+            alt += [dict(origen=i, en=k, tipo=e["tipo"], destino=e["destino"], articulos="|".join(e["articulos"]))
+                    for e in R.modificaciones(R.plegar(t), N.fecha[i], res, i)]
+pd.DataFrame(alt).to_csv(D / "eventos_alt.csv", index=False)
 C = pd.DataFrame([(a, b, n) for (a, b), n in citas.items()], columns=["origen", "destino", "menciones"])
 C["tipo_origen"] = C.origen.map(N.tipo); C["fecha"] = C.origen.map(N.fecha)
 C.to_csv(D / "citas.csv", index=False)

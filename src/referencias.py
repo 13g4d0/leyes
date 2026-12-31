@@ -21,13 +21,20 @@ def plegar(t):
     t = "".join(unicodedata.normalize("NFKD", c)[:1] if c not in "“”«»" else '"' for c in t)
     t = re.sub(r"[‐‑‒–—―]", "-", t)
     t = re.sub(r"\s+", " ", t).lower()
+    # letras sueltas que deja el PDF: "a rticulo", "la le y no. 3489", "de c reto"
+    t = re.sub(r"\ba ?r ?t ?i ?c ?u ?l ?o( ?s)?\b", lambda m: "articulo" + ("s" if m[1] else ""), t)
+    t = re.sub(r"\b(?:l ey|le y)(es)?\b", lambda m: "ley" + (m[1] or ""), t)
+    t = re.sub(r"\ble yes\b|\bl eyes\b|\bley es(?= n)", "leyes", t)
     return RE_ORD.sub(lambda m: m.group(1) + str(ORD.index(m.group(2)[:-1]) + 1), t)
 
 
 # --- menciones a leyes -------------------------------------------------------
 _NUM_PRE = r"(?:i?n(?:umeros?|ums?|ros?|\.?\s?os?|[9evy])?[\s.,:;?*'\"-]{0,4})"
 _NUM = r"(\d{1,2}[.,]\d{3}(?!\d)|\d{1,5}(?:\s\d(?=\s?-\s?\d{2}))?)(?:\s?-\s?((?:19|20)\d{2}|\d{2}))?(?![\d])"
-RE_LEY = re.compile(r"\b(ley(?:es)?)\s+(?:(?:organica|general|sectorial)\s+)?" + _NUM_PRE + "?" + _NUM)
+RE_LEY = re.compile(r"\b(ley(?:es)?)\s+(?:(?:organica|general|sectorial)\s+)?" + _NUM_PRE + "?" + _NUM + r"(?:\s?-?\s?bis\b)?")
+# "la ley 118 de telecomunicaciones, de fecha 1 de febrero de 1966": el nombre va entre el número y la fecha
+RE_FECHA_LEJOS = re.compile(r"[\s,]+(?:(?!\bley|\bart|\bdecreto|\bmodific|\bderog)[^.;:\"\d]){3,90}?,?\s+(?:de\s+fecha|del?)\s+\d{1,2}\s+de\s+(?:%s)\s+"
+                            r"(?:del?\s+)?(?:ano\s+)?((?:18|19|20)\d{2})\b" % _MES)
 # "Ley de Vías de Comunicación, N° 1474": nombre entre la palabra ley y el número
 RE_LEY_NOMBRE = re.compile(r"\b(ley)\s+(?!n)(?:(?!\bley|\bart|\bdecreto|\bresoluci|\bgaceta|\bg\.\s?o|\bpor\b)[^.;:\"\d]){4,180}?"
                            r"\b(?:n(?:umero|um|o|ro)|n(?=[?*'.°]))[\s.,:;?*'°o]{0,4}" + _NUM)
@@ -112,7 +119,7 @@ def crudas(t):
         num, suf = m.group(2), m.group(3)
         ini = m.start()
         while True:
-            f = RE_FECHA.match(t, fin)
+            f = RE_FECHA.match(t, fin) or (None if suf else RE_FECHA_LEJOS.match(t, fin))
             ano = int(f.group(1)) if f else None
             if f:
                 fin = f.end()
@@ -129,7 +136,13 @@ def crudas(t):
 def menciones(t, fecha, resolver):
     """Lista ordenada de (ini, fin, id) de leyes y códigos citados."""
     ano = int(fecha[:4])
-    out = [(a, b, resolver(n, s, y, ano)) for a, b, n, s, y in crudas(t)]
+    cs = crudas(t)
+    # "la Ley núm. 137-11 ... la referida Ley 137": sin año, vale el que el mismo texto le da a ese número
+    aqui = {}
+    for _, _, n, s, _ in cs:
+        if s:
+            aqui.setdefault(n, Counter())[s] += 1
+    out = [(a, b, resolver(n, s if s or y or n not in aqui else aqui[n].most_common(1)[0][0], y, ano)) for a, b, n, s, y in cs]
     for m in RE_CODIGO.finditer(t):
         i = id_codigo(m.group(1), fecha)
         # fórmula de entrada en vigor ("transcurridos los plazos fijados en el Código Civil"): no es una cita

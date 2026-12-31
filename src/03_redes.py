@@ -5,7 +5,10 @@ from estilo import *
 B = Path(__file__).parents[1]; D, S = B / "datos", B / "salidas"
 N = pd.read_csv(D / "normas.csv").set_index("id")
 C, E = pd.read_csv(D / "citas.csv"), pd.read_csv(D / "eventos.csv")
-NOMBRES = {"ley-76-2002": "76-02 Código Procesal Penal (2002)", "ley-11-1992": "11-92 Código Tributario", "ley-87-2001": "87-01 Seguridad Social",
+NOMBRES = {"ley-137-2011": "137-11 Tribunal Constitucional", "ley-834-1978": "834-78 Procedimiento Civil", "ley-3726-1953": "3726-53 Casación",
+    "ley-590-2016": "590-16 Policía Nacional", "ley-13-2007": "13-07 Tribunal Superior Administrativo", "ley-10-2015": "10-15 Reforma del CPP",
+    "ley-42-2001": "42-01 Salud", "ley-111-1942": "111-42 Exequátur", "ley-146-1967": "146-67 Pasantía Médica", "ley-3455-1952": "3455-52 Organización Municipal",
+    "ley-19-2000": "19-00 Mercado de Valores", "ley-112-2000": "112-00 Hidrocarburos", "ley-76-2002": "76-02 Código Procesal Penal (2002)", "ley-11-1992": "11-92 Código Tributario", "ley-87-2001": "87-01 Seguridad Social",
     "ley-479-2008": "479-08 Sociedades", "ley-16-1992": "16-92 Código de Trabajo", "ley-41-2008": "41-08 Función Pública",
     "ley-247-2012": "247-12 Administración Pública", "ley-107-2013": "107-13 Procedimiento Administrativo", "ley-340-2006": "340-06 Compras y Contrataciones",
     "ley-1-2012": "1-12 Estrategia Nacional de Desarrollo", "ley-423-2006": "423-06 Orgánica de Presupuesto", "ley-200-2004": "200-04 Acceso a la Información",
@@ -20,7 +23,7 @@ NOMBRES = {"ley-76-2002": "76-02 Código Procesal Penal (2002)", "ley-11-1992": 
 nom = lambda i: NOMBRES.get(i, i.replace("ley-", "").replace("codigo-", "Código "))
 L = C[(C.tipo_origen == "ley") & ~C.destino.str.endswith("s.f.")]
 mods = set(zip(E.origen, E.destino))
-PER = {"todo": ("1900", "2100"), "1940-1962": ("1940", "1963"), "1978-1984": ("1978", "1985"), "2011-2026": ("2011", "2027")}
+PER = {"todo": ("1900", "2100"), "1940-1962": ("1940", "1963"), "1978-1984": ("1978", "1985"), "1997-2010": ("1997", "2011"), "2011-2026": ("2011", "2027"), "1997-2026": ("1997", "2027")}
 
 
 def grafo(a, b):
@@ -55,23 +58,29 @@ R = pd.DataFrame(res); R.to_csv(S / "redes_resumen.csv", index=False); print(R.t
 T = pd.concat(tablas); T.to_csv(S / "redes_centralidad.csv", index=False)
 dec = C[(C.tipo_origen == "decreto") & (C.fecha >= "2011")].groupby("destino").origen.nunique().sort_values(ascending=False)
 dec.rename("decretos").to_csv(S / "leyes_invocadas_por_decretos.csv")
+sen = C[C.tipo_origen == "sentencia"].copy(); sen["corte"] = sen.origen.str.extract(r"-(tc|tse)")[0]
+sen = sen[sen.destino.str.match(r"ley-\d+-\d{4}$|codigo")].groupby(["corte", "destino"]).origen.nunique().rename("sentencias").reset_index().sort_values(["corte", "sentencias"], ascending=[True, False])
+sen.to_csv(S / "leyes_invocadas_por_sentencias.csv", index=False)
+print(sen.groupby("corte").head(12).to_string(index=False))
 for p in PER: print("\n", p); print(T[T.periodo == p].head(12)[["id", "nombre", "citada_por", "pagerank", "intermediacion"]].round(4).to_string(index=False))
 print("\ndecretos 2011+\n", dec.head(12).to_string())
 print("mayor intermediación:", T[T.periodo == "2011-2026"].nlargest(8, "intermediacion")[["id", "intermediacion"]].values.tolist())
 
 # figura 1: más citadas
-fig, ax = plt.subplots(1, 2, figsize=(13, 5.2)); plt.subplots_adjust(wspace=.75)
-x = T[T.periodo == "2011-2026"].head(12)[::-1]
-for a_, et, v, ti in [(ax[0], x.nombre, x.citada_por, "Leyes que citan cada norma, 2011-2026"),
-                      (ax[1], [nom(i) for i in dec.index[:12]][::-1], dec.values[:12][::-1], "Decretos que invocan cada norma, 2011-2026")]:
+fig, ax = plt.subplots(1, 3, figsize=(20, 5.2)); plt.subplots_adjust(wspace=.8)
+x = T[T.periodo == "1997-2026"].head(12)[::-1]
+tc = sen[sen.corte == "tc"].head(12)[::-1]
+for a_, et, v, ti in [(ax[0], x.nombre, x.citada_por, "Leyes que citan cada norma, 1997-2026"),
+                      (ax[1], [nom(i) for i in dec.index[:12]][::-1], dec.values[:12][::-1], "Decretos que invocan cada norma, 2011-2026"),
+                      (ax[2], [nom(i) for i in tc.destino], tc.sentencias.values, "Sentencias del TC que citan cada norma")]:
     a_.barh(range(len(v)), v, color=AZUL, height=.62); a_.set_yticks(range(len(v)), et, color=TINTA); a_.set_title(ti)
     a_.spines["bottom"].set_visible(False); a_.set_xticks([]); a_.tick_params(length=0)
     for k, q in enumerate(v): a_.text(q + max(v) * .01, k, int(q), va="center", color=GRIS)
 fig.savefig(S / "fig1_mas_citadas.png"); plt.close()
 
-# figura 2: red 2011-2026, núcleo denso
-G = grafo(*PER["2011-2026"])
-H = nx.k_core(G.to_undirected(), 5); G = G.subgraph(max(nx.connected_components(H), key=len)).copy()
+# figura 2: red 1997-2026, núcleo denso
+G = grafo(*PER["1997-2026"])
+H = nx.k_core(G.to_undirected(), 6); G = G.subgraph(max(nx.connected_components(H), key=len)).copy()
 pos = nx.kamada_kawai_layout(G.to_undirected())
 gi = dict(G.in_degree()); fig, ax = plt.subplots(figsize=(13, 11))
 for tp, col, w, al in [("cita", "#b5b5b5", .4, .35), ("modifica", NARANJA, 1.1, .85)]:
@@ -86,5 +95,5 @@ for i in sorted(G, key=gi.get, reverse=True)[:16]:
     ax.annotate(nom(i), (x0, y0), (x0, y), fontsize=8.5, ha="center", va="bottom", bbox=dict(fc="white", ec="none", alpha=.85, pad=.8),
                 arrowprops=dict(arrowstyle="-", color=GRIS, lw=.5))
 ax.plot([], [], color="#b5b5b5", label="cita"); ax.plot([], [], color=NARANJA, label="modifica o deroga"); ax.legend(loc="lower left")
-ax.set_title(f"Red de leyes dominicanas, 2011-2026: núcleo de {len(G)} normas con 5 o más vínculos (tamaño = citas recibidas en el núcleo)"); ax.axis("off")
-fig.savefig(S / "fig2_red_2011_2026.png")
+ax.set_title(f"Red de leyes dominicanas, 1997-2026: núcleo de {len(G)} normas con 6 o más vínculos (tamaño = citas recibidas en el núcleo)"); ax.axis("off")
+fig.savefig(S / "fig2_red_1997_2026.png")

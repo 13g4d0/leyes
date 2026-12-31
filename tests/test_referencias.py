@@ -55,3 +55,39 @@ def test_menciones(txt, ids):
 ])
 def test_modificaciones(txt, esperado):
     assert ev(txt) == esperado
+
+
+@pytest.mark.parametrize("txt,esperado", [
+    ("Se deroga la Ley 118 de Telecomunicaciones, de fecha 1 de febrero de 1966.", [("deroga", "ley-118-1966", [], False, True)]),
+    ("Se modifica el artículo 42 de la Ley No. 1306-bis, del 21 de mayo de 1937, para que", [("modifica", "ley-1306-1937", ["42"], False, False)]),
+    ("Se modifica el a rtículo 5 de la Le y No. 72-02, para que", [("modifica", "ley-72-2002", ["5"], False, False)]),
+])
+def test_textos_de_lawcodex(txt, esperado):
+    assert ev(txt) == esperado
+
+
+def test_separar_normas_pegadas():
+    from separar import fecha, segmentos
+    fin = "DADA en Santo Domingo, a los dieciséis (16) días del mes de mayo del año dos mil uno. "
+    t = ("Ley No. 11-01 que declara amnistía. EL CONGRESO NACIONAL En Nombre de la República Ley No. 11-01 " + "x " * 200 + fin
+         + "HIPOLITO MEJIA Ley No. 12-01 que modifica la Ley No. 146-00. EL CONGRESO NACIONAL En Nombre de la República Ley No. 12-01 "
+         + "VISTA la Ley No. 11-92. " + fin + "Res. No. 13-01 que aprueba un contrato. EL CONGRESO NACIONAL En Nombre de la República Res. No. 13-01 " + fin)
+    s = segmentos(t)
+    assert [x[:3] for x in s] == [(None, None, None), ("ley", 12, 2001), ("resolucion", 13, 2001)]
+    assert s[1][3].startswith("Ley No. 12-01 que modifica") and "13-01" not in s[1][3]
+    assert fecha(s[1][3], 2001) == "2001-05-16"
+
+
+def test_partir_articulos():
+    from separar import partir
+    t = ('VISTO el artículo 1 de la Constitución. HA DADO LA SIGUIENTE LEY:\n###### Artículo 1 Se modifica el artículo 30 de la Ley 11-92: '
+         '"Artículo 2.- Texto citado".\nART. 2.- Otra cosa.\nArtículo Tercero. Final.')
+    p = partir(t)
+    assert list(p) == ["preambulo", "articulo-001", "articulo-002", "articulo-003"]
+    assert "Texto citado" in p["articulo-001"] and p["articulo-002"].startswith("ART. 2")
+
+
+def test_numero_sin_ano_toma_el_del_mismo_texto():
+    t = R.plegar("Conforme a la Ley núm. 137-11, Orgánica del Tribunal Constitucional, el artículo 53 de la referida Ley núm. 137 dispone")
+    r = R.Resolutor(["ley-137-1971"]); r.aprender(137, 1971)
+    assert {i for *_, i in R.menciones(t, "2021-01-01", r)} == {"ley-137-2011"}

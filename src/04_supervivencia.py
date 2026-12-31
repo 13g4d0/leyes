@@ -1,8 +1,9 @@
 """A) ¿Cuánto dura una modificación de artículo?  B) ¿Cuánto tarda una ley en ser modificada?
 
-Ventana: 2011 en adelante, el único tramo con cobertura alta (ver validar.py). Censura a los 20 años o al
+Ventana: 2004 en adelante, el tramo continuo con cobertura alta (ver validar.py; faltan los tomos de 2002 y 2003).
+Con otro año como argumento (2011, 1997) solo escribe cox_<año>.csv: comprueba si el resultado depende de la ventana. Censura a los 20 años o al
 último día del corpus, como en el análisis uruguayo."""
-import warnings
+import sys, warnings
 from pathlib import Path
 import numpy as np, pandas as pd
 from lifelines import CoxPHFitter, KaplanMeierFitter
@@ -11,7 +12,9 @@ from estilo import *
 B = Path(__file__).parents[1]; D, S = B / "datos", B / "salidas"
 N = pd.read_csv(D / "normas.csv", parse_dates=["fecha"]).set_index("id")
 E = pd.read_csv(D / "eventos.csv", dtype={"articulos": str}, parse_dates=["fecha"])
-INI, FIN = pd.Timestamp("2011-01-01"), N.fecha.max()
+ANO = int(sys.argv[1]) if len(sys.argv) > 1 else 2004
+PRINCIPAL = ANO == 2004
+INI, FIN = pd.Timestamp(f"{ANO}-01-01"), N.fecha.max()
 E = E[E.fecha >= INI]
 tit = N.titulo.fillna("").str.lower()
 fiscal = N.presupuesto | tit.str.contains(r"tribut|recaudator|impuest|fiscal|itbis|arancel")
@@ -59,14 +62,15 @@ A.loc[A.dur > 20, ["dur", "evento"]] = [20, 0]
 A["fiscal"] = A.origen.map(fiscal).fillna(False).astype(int)
 A["edad_ley"] = (A.inicio.dt.year - A.destino.str.extract(r"-(\d{4})$")[0].astype(float)).fillna(130) / 10
 A["log_n_arts"] = np.log(A.groupby("origen").art.transform("size"))
-A.to_csv(S / "supervivencia_A_modificaciones.csv", index=False)
+if PRINCIPAL: A.to_csv(S / "supervivencia_A_modificaciones.csv", index=False)
 print("\nA: n", len(A), "leyes modificadoras", A.origen.nunique(), A.por.value_counts().to_dict())
 print("eventos por ley modificada:", A[A.evento == 1].groupby(["destino", "por"]).size().sort_values(ascending=False).head(12).to_dict())
 A1 = A.assign(evento=(A.por == "articulo").astype(int))
 sinc = A[A.destino != "ley-76-2002"]
 cv = ["fiscal", "parcial", "edad_ley", "log_n_arts"]
 R = [cox(A, cv, "A1 cualquier final", "origen"), cox(A1, cv, "A2 solo cambio del artículo", "origen"),
-     cox(sinc, cv, "A3 = A1 sin el Código Procesal Penal", "origen")]
+     cox(sinc, cv, "A3 = A1 sin el Código Procesal Penal", "origen"),
+     cox(A1[A1.destino != "ley-11-1992"], cv, "A4 = A2 sin el Código Tributario", "origen")]
 
 # ---------------- B: de la promulgación a la primera modificación ----------------
 prim = E[~E.destino.str.endswith("s.f.")].groupby("destino").fecha.min()
@@ -74,20 +78,24 @@ L = N[(N.tipo == "ley") & (N.fecha >= INI) & ~tit.str.contains("modific|derog|en
 L["t"] = L.index.map(prim); L.loc[L.t <= L.fecha, "t"] = pd.NaT
 L["evento"] = L.t.notna().astype(int); L["dur"] = (L.t.fillna(FIN) - L.fecha).dt.days / AN
 L = L[L.dur > 0]
+L.loc[L.dur > 20, ["dur", "evento"]] = [20, 0]
 L["presupuesto"] = L.presupuesto.astype(int); L["log_articulos"] = np.log(L.n_archivos.clip(1))
-L["simbolica"] = tit[L.index].str.contains(r"designa|declara|nombre|d[ií]a nacional|reconoce|h[eé]roe|eleva|patrimonio").astype(int)
+L["simbolica"] = tit[L.index].str.contains(r"designa|declara|nombre|d[ií]a nacional|reconoce|h[eé]roe|eleva|patrimonio|pensi[oó]n|erig|crea el (?:distrito )?municipi").astype(int)
+L["de_lawcodex"] = (L.fuente == "LawCodex").astype(int)
 L["grupo"] = np.where(L.presupuesto == 1, "presupuesto", np.where(L.simbolica == 1, "simbolica", "ordinaria"))
-L[["titulo", "fecha", "t", "dur", "evento", "grupo", "n_archivos"]].to_csv(S / "supervivencia_B_leyes.csv")
+if PRINCIPAL: L[["titulo", "fecha", "t", "dur", "evento", "grupo", "n_archivos"]].to_csv(S / "supervivencia_B_leyes.csv")
 print("\nB:", L.groupby("grupo").agg(n=("evento", "size"), eventos=("evento", "sum"), arts=("n_archivos", "median")))
-R += [cox(L, ["presupuesto", "simbolica", "log_articulos"], "B1 leyes"), cox(L[L.presupuesto == 0], ["simbolica", "log_articulos"], "B2 leyes sin presupuesto")]
-pd.concat(R).to_csv(S / "cox.csv", index=False)
+R += [cox(L, ["presupuesto", "simbolica", "log_articulos"], "B1 leyes"), cox(L[L.presupuesto == 0], ["simbolica", "log_articulos"], "B2 leyes sin presupuesto"),
+      cox(L[L.presupuesto == 0], ["simbolica", "log_articulos", "de_lawcodex"], "B3 = B2 controlando la fuente del texto")]
+pd.concat(R).to_csv(S / ("cox.csv" if PRINCIPAL else f"cox_{ANO}.csv"), index=False)
+if not PRINCIPAL: sys.exit()
 
 
 def km(ax, grupos, titulo, ylab):
     for (nombre, d), c in zip(grupos, [AZUL, NARANJA, AGUA]):
         k = KaplanMeierFitter().fit(d.dur, d.evento, label=f"{nombre} (n={len(d)}, eventos={int(d.evento.sum())})")
         k.plot_survival_function(ax=ax, color=c, lw=2, ci_alpha=.13)
-        print(nombre, {t: round(float(k.predict(t)), 3) for t in (1, 3, 5, 10, 14)}, "mediana", k.median_survival_time_)
+        print(nombre, {t: round(float(k.predict(t)), 3) for t in (1, 3, 5, 10, 15, 19)}, "mediana", k.median_survival_time_)
     ax.set_title(titulo); ax.set_ylim(0, 1.02); ax.set_xlabel("años"); ax.set_ylabel(ylab); ax.legend(loc="lower left")
     ax.yaxis.grid(True, color=REJILLA, lw=.8); ax.set_axisbelow(True)
     ax.yaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1, decimals=0))
@@ -95,7 +103,7 @@ def km(ax, grupos, titulo, ylab):
 
 print("\nKaplan-Meier")
 fig, ax = plt.subplots(1, 2, figsize=(14, 5))
-km(ax[0], [("Ordinarias", L[L.grupo == "ordinaria"]), ("Presupuesto", L[L.grupo == "presupuesto"]), ("Simbólicas", L[L.grupo == "simbolica"])],
-   "Leyes promulgadas desde 2011: sin ser modificadas", "siguen intactas")
-km(ax[1], [("Todas", A), ("Sin el Código Procesal Penal", sinc)], "Modificaciones de artículos desde 2011: siguen en pie", "siguen vigentes")
+km(ax[0], [("Ordinarias", L[L.grupo == "ordinaria"]), ("Presupuesto", L[L.grupo == "presupuesto"]), ("Simbólicas o particulares", L[L.grupo == "simbolica"])],
+   "Leyes promulgadas desde 2004: sin ser modificadas", "siguen intactas")
+km(ax[1], [("Todas", A), ("Sin el Código Procesal Penal", sinc)], "Modificaciones de artículos desde 2004: siguen en pie", "siguen vigentes")
 fig.savefig(S / "fig3_supervivencia.png")

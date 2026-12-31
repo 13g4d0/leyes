@@ -1,0 +1,24 @@
+PDF ley-126-2002: 4 de septiembre de 2002 (20 de 22 citas)
+PDF ley-1306-1937: 21 de mayo de 1937 (1 de 1 citas)
+PDF ley-136-2003: 7 de agosto de 2003 (57 de 57 citas)
+PDF ley-4314-1955: 22 de octubre de 1955 (5 de 5 citas)
+PDF ley-5038-1958: 21 de noviembre de 1958 (141 de 141 citas)
+PDF ley-183-2002: 21 de noviembre de 2002 (43 de 44 citas)
+PDF ley-50-1988: 30 de mayo de 1988 (24 de 25 citas) [consolidado: sin texto]
+descartes: {'LawCodex pegadas / decreto': 1724, 'LawCodex pegadas / sin fecha, cortas o de otro año': 62, 'LawCodex / año incoherente': 14, 'LawCodex / sin número o fecha': 4, 'LawCodex / ya estaba': 901, 'ley.do / ya estaba': 2328, 'ley.do / sin texto, número o fecha': 3, 'PDF / ya estaba': 6}
+               n       desde       hasta       ocr
+tipo                                              
+decreto     9107  1932-06-14  2026-12-10  0.144175
+ley         2321  1937-05-21  2026-12-15  0.273158
+resolucion  6883  1941-07-02  2026-12-03  0.030946
+sentencia   1320  2012-04-17  2026-07-28  0.000000
+fuente      tipo      
+LawCodex    ley           1075
+            resolucion    6207
+PDF         ley              7
+lexifina    decreto       4052
+            ley           1229
+            resolucion     676
+ley.do      decreto       5055
+            ley             10
+sentencias  sentencia     1320

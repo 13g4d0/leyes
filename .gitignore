@@ -1,4 +1,5 @@
 .venv
+fuentes/
 __pycache__/
 .pytest_cache/
-datos/textos.jsonl
+datos/textos*.jsonl

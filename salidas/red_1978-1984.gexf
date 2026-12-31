@@ -1092,12 +1092,6 @@
           <attvalue for="1" value="" />
         </attvalues>
       </node>
-      <node id="ley-906-1935" label="906-1935">
-        <attvalues>
-          <attvalue for="0" value="0" />
-          <attvalue for="1" value="" />
-        </attvalues>
-      </node>
       <node id="ley-385-1932" label="385-1932">
         <attvalues>
           <attvalue for="0" value="0" />
@@ -1123,6 +1117,12 @@
         </attvalues>
       </node>
       <node id="ley-136-1971" label="136-1971">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="" />
+        </attvalues>
+      </node>
+      <node id="ley-912-1935" label="912-1935">
         <attvalues>
           <attvalue for="0" value="0" />
           <attvalue for="1" value="" />
@@ -1158,6 +1158,12 @@
           <attvalue for="1" value="" />
         </attvalues>
       </node>
+      <node id="ley-456-1973" label="456-1973">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="" />
+        </attvalues>
+      </node>
       <node id="ley-5729-1961" label="5729-1961">
         <attvalues>
           <attvalue for="0" value="0" />
@@ -1171,12 +1177,6 @@
         </attvalues>
       </node>
       <node id="ley-2859-1951" label="2859-1951">
-        <attvalues>
-          <attvalue for="0" value="0" />
-          <attvalue for="1" value="" />
-        </attvalues>
-      </node>
-      <node id="ley-708-1985" label="708-1985">
         <attvalues>
           <attvalue for="0" value="0" />
           <attvalue for="1" value="" />
@@ -1200,6 +1200,18 @@
           <attvalue for="1" value="que establece que el Instituto de Estabilzación de Precios será el distribuidor único del arúcer de producción nacional para el consumo interno». 1G O. N9O 9352" />
         </attvalues>
       </node>
+      <node id="ley-126-1971" label="126-1971">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="" />
+        </attvalues>
+      </node>
+      <node id="ley-134-1971" label="134-1971">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="" />
+        </attvalues>
+      </node>
       <node id="ley-5852-1962" label="5852-1962">
         <attvalues>
           <attvalue for="0" value="0" />
@@ -1218,7 +1230,7 @@
           <attvalue for="1" value="" />
         </attvalues>
       </node>
-      <node id="ley-111-1942" label="111-1942">
+      <node id="ley-111-1942" label="111-42 Exequátur">
         <attvalues>
           <attvalue for="0" value="0" />
           <attvalue for="1" value="" />
@@ -1231,6 +1243,12 @@
         </attvalues>
       </node>
       <node id="ley-5635-1961" label="5635-1961">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="" />
+        </attvalues>
+      </node>
+      <node id="ley-165-1964" label="165-1964">
         <attvalues>
           <attvalue for="0" value="0" />
           <attvalue for="1" value="" />
@@ -1272,16 +1290,16 @@
           <attvalue for="1" value="" />
         </attvalues>
       </node>
-      <node id="ley-199-1966" label="199-1966">
+      <node id="ley-199-1975" label="199-1975">
         <attvalues>
           <attvalue for="0" value="0" />
           <attvalue for="1" value="" />
         </attvalues>
       </node>
-      <node id="ley-227-1940" label="227-1940">
+      <node id="ley-227-1977" label="227-1977">
         <attvalues>
-          <attvalue for="0" value="1" />
-          <attvalue for="1" value="sobre extracción de productos derivados de los bosques.—." />
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="" />
         </attvalues>
       </node>
       <node id="ley-237-1943" label="237-1943">
@@ -1332,6 +1350,12 @@
           <attvalue for="1" value="" />
         </attvalues>
       </node>
+      <node id="ley-299-1966" label="299-1966">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="" />
+        </attvalues>
+      </node>
       <node id="ley-2792-1951" label="2792-1951">
         <attvalues>
           <attvalue for="0" value="0" />
@@ -1345,6 +1369,18 @@
         </attvalues>
       </node>
       <node id="ley-750-1977" label="750-1977">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="" />
+        </attvalues>
+      </node>
+      <node id="ley-30-1979" label="30-1979">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="" />
+        </attvalues>
+      </node>
+      <node id="ley-39-1966" label="39-1966">
         <attvalues>
           <attvalue for="0" value="0" />
           <attvalue for="1" value="" />
@@ -1405,6 +1441,12 @@
         </attvalues>
       </node>
       <node id="ley-40-1963" label="40-1963">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="" />
+        </attvalues>
+      </node>
+      <node id="ley-684-1965" label="684-1965">
         <attvalues>
           <attvalue for="0" value="0" />
           <attvalue for="1" value="" />
@@ -1476,6 +1518,12 @@
           <attvalue for="1" value="" />
         </attvalues>
       </node>
+      <node id="ley-1306-1937" label="1306-1937">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="Divorcio (1306-bis)" />
+        </attvalues>
+      </node>
       <node id="ley-142-1971" label="142-1971">
         <attvalues>
           <attvalue for="0" value="0" />
@@ -1488,7 +1536,7 @@
           <attvalue for="1" value="" />
         </attvalues>
       </node>
-      <node id="ley-3455-1952" label="3455-1952">
+      <node id="ley-3455-1952" label="3455-52 Organización Municipal">
         <attvalues>
           <attvalue for="0" value="1" />
           <attvalue for="1" value="del Congreso Nacional, de Organización Municipal (Gaceta Oficial No. 7521, del 29 de enero de 1953." />
@@ -1518,13 +1566,19 @@
           <attvalue for="1" value="" />
         </attvalues>
       </node>
-      <node id="ley-146-1971" label="146-1971">
+      <node id="ley-146-1967" label="146-67 Pasantía Médica">
         <attvalues>
-          <attvalue for="0" value="1" />
-          <attvalue for="1" value="DISPOSICIONES SUSTANTIVAS TÍTULO I DEL DOMINIO DE LAS SUBSTANCIAS MINERALES CAPÍTULO 1 Del Dominio Art. 1.- Las substancias minerales de toda naturaleza, que se" />
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="" />
         </attvalues>
       </node>
       <node id="ley-170-1971" label="170-1971">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="" />
+        </attvalues>
+      </node>
+      <node id="ley-171-1971" label="171-1971">
         <attvalues>
           <attvalue for="0" value="0" />
           <attvalue for="1" value="" />
@@ -1576,12 +1630,6 @@
         <attvalues>
           <attvalue for="0" value="0" />
           <attvalue for="1" value="" />
-        </attvalues>
-      </node>
-      <node id="ley-99-1967" label="99-1967">
-        <attvalues>
-          <attvalue for="0" value="1" />
-          <attvalue for="1" value="LEY." />
         </attvalues>
       </node>
       <node id="codigo-trabajo-1951" label="Código trabajo-1951">
@@ -1638,22 +1686,16 @@
           <attvalue for="1" value="que regula la fabricaci6n, elaboraci6n, envases almacenamiento, importaci6n, expendio y comercio en cualquier forma de insecticidas, zoocidas fitocidas, pestici" />
         </attvalues>
       </node>
-      <node id="ley-223-1940" label="223-1940">
+      <node id="ley-229-1980" label="229-1980">
         <attvalues>
-          <attvalue for="0" value="1" />
-          <attvalue for="1" value="sobre pago de los jornales y salarios por las Empresas Agrícolas.—." />
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="" />
         </attvalues>
       </node>
       <node id="ley-821-1927" label="821-1927">
         <attvalues>
           <attvalue for="0" value="0" />
           <attvalue for="1" value="" />
-        </attvalues>
-      </node>
-      <node id="ley-250-1943" label="250-1943">
-        <attvalues>
-          <attvalue for="0" value="1" />
-          <attvalue for="1" value="mue modiñca el Art, 63 de la Ley No 124, sobre Distribución de Aguas Públicas.—." />
         </attvalues>
       </node>
       <node id="ley-5235-1959" label="5235-1959">
@@ -1663,6 +1705,12 @@
         </attvalues>
       </node>
       <node id="ley-5432-1960" label="5432-1960">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="" />
+        </attvalues>
+      </node>
+      <node id="ley-257-1966" label="257-1966">
         <attvalues>
           <attvalue for="0" value="0" />
           <attvalue for="1" value="" />
@@ -1881,47 +1929,47 @@
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-906-1978" target="ley-906-1935" id="41" weight="1">
+      <edge source="ley-907-1978" target="ley-385-1932" id="41" weight="5">
+        <attvalues>
+          <attvalue for="2" value="modifica" />
+        </attvalues>
+      </edge>
+      <edge source="ley-909-1978" target="ley-692-1965" id="42" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-907-1978" target="ley-385-1932" id="42" weight="5">
-        <attvalues>
-          <attvalue for="2" value="modifica" />
-        </attvalues>
-      </edge>
-      <edge source="ley-909-1978" target="ley-692-1965" id="43" weight="1">
+      <edge source="ley-911-1978" target="ley-5911-1962" id="43" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-911-1978" target="ley-5911-1962" id="44" weight="1">
+      <edge source="ley-911-1978" target="ley-13-1974" id="44" weight="3">
+        <attvalues>
+          <attvalue for="2" value="modifica" />
+        </attvalues>
+      </edge>
+      <edge source="ley-912-1978" target="ley-692-1965" id="45" weight="2">
+        <attvalues>
+          <attvalue for="2" value="modifica" />
+        </attvalues>
+      </edge>
+      <edge source="ley-912-1978" target="ley-190-1967" id="46" weight="2">
+        <attvalues>
+          <attvalue for="2" value="modifica" />
+        </attvalues>
+      </edge>
+      <edge source="ley-912-1978" target="ley-136-1971" id="47" weight="2">
+        <attvalues>
+          <attvalue for="2" value="modifica" />
+        </attvalues>
+      </edge>
+      <edge source="ley-912-1978" target="ley-5911-1962" id="48" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-911-1978" target="ley-13-1974" id="45" weight="3">
-        <attvalues>
-          <attvalue for="2" value="modifica" />
-        </attvalues>
-      </edge>
-      <edge source="ley-912-1978" target="ley-692-1965" id="46" weight="2">
-        <attvalues>
-          <attvalue for="2" value="modifica" />
-        </attvalues>
-      </edge>
-      <edge source="ley-912-1978" target="ley-190-1967" id="47" weight="2">
-        <attvalues>
-          <attvalue for="2" value="modifica" />
-        </attvalues>
-      </edge>
-      <edge source="ley-912-1978" target="ley-136-1971" id="48" weight="2">
-        <attvalues>
-          <attvalue for="2" value="modifica" />
-        </attvalues>
-      </edge>
-      <edge source="ley-912-1978" target="ley-5911-1962" id="49" weight="1">
+      <edge source="ley-912-1978" target="ley-912-1935" id="49" weight="2">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
@@ -1951,54 +1999,54 @@
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-921-1978" target="ley-456-1976" id="55" weight="3">
+      <edge source="ley-921-1978" target="ley-456-1976" id="55" weight="2">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-927-1978" target="ley-49-1966" id="56" weight="1">
+      <edge source="ley-921-1978" target="ley-456-1973" id="56" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-82-1979" target="ley-5729-1961" id="57" weight="1">
+      <edge source="ley-927-1978" target="ley-49-1966" id="57" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-82-1979" target="ley-5729-1961" id="58" weight="1">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-82-1979" target="ley-144-1971" id="58" weight="1">
+      <edge source="ley-82-1979" target="ley-144-1971" id="59" weight="1">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-86-1979" target="ley-86-1978" id="59" weight="1">
+      <edge source="ley-86-1979" target="ley-86-1978" id="60" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-86-1979" target="ley-49-1966" id="60" weight="1">
+      <edge source="ley-86-1979" target="ley-49-1966" id="61" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-86-1979" target="ley-2439-1950" id="61" weight="1">
+      <edge source="ley-86-1979" target="ley-2439-1950" id="62" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-108-1980" target="ley-2859-1951" id="62" weight="1">
+      <edge source="ley-108-1980" target="ley-2859-1951" id="63" weight="1">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-108-1980" target="ley-108-1967" id="63" weight="1">
+      <edge source="ley-108-1980" target="ley-108-1967" id="64" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-108-1980" target="ley-708-1985" id="64" weight="1">
-        <attvalues>
-          <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
       <edge source="ley-108-1980" target="ley-708-1965" id="65" weight="1">
@@ -2031,917 +2079,957 @@
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-126-1980" target="ley-134-1980" id="71" weight="2">
+      <edge source="ley-126-1980" target="ley-126-1971" id="71" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-126-1980" target="ley-134-1971" id="72" weight="2">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-126-1980" target="ley-5852-1962" id="72" weight="1">
+      <edge source="ley-126-1980" target="ley-5852-1962" id="73" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-128-1980" target="ley-49-1966" id="73" weight="1">
+      <edge source="ley-128-1980" target="ley-49-1966" id="74" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-128-1980" target="ley-2439-1950" id="74" weight="1">
+      <edge source="ley-128-1980" target="ley-2439-1950" id="75" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-133-1980" target="ley-5057-1958" id="75" weight="1">
+      <edge source="ley-133-1980" target="ley-5057-1958" id="76" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-133-1980" target="ley-3787-1954" id="76" weight="1">
+      <edge source="ley-133-1980" target="ley-3787-1954" id="77" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-134-1980" target="ley-49-1966" id="77" weight="1">
+      <edge source="ley-134-1980" target="ley-134-1971" id="78" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-136-1980" target="ley-111-1942" id="78" weight="1">
+      <edge source="ley-134-1980" target="ley-49-1966" id="79" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-136-1980" target="ley-136-1971" id="79" weight="1">
+      <edge source="ley-136-1980" target="ley-111-1942" id="80" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-136-1980" target="codigo-procedimiento-criminal" id="80" weight="2">
+      <edge source="ley-136-1980" target="ley-136-1971" id="81" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-140-1980" target="ley-49-1966" id="81" weight="1">
+      <edge source="ley-136-1980" target="codigo-procedimiento-criminal" id="82" weight="2">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-140-1980" target="ley-2439-1950" id="82" weight="1">
+      <edge source="ley-140-1980" target="ley-49-1966" id="83" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-164-1980" target="ley-5635-1961" id="83" weight="3">
-        <attvalues>
-          <attvalue for="2" value="modifica" />
-        </attvalues>
-      </edge>
-      <edge source="ley-165-1980" target="ley-5220-1960" id="84" weight="4">
-        <attvalues>
-          <attvalue for="2" value="modifica" />
-        </attvalues>
-      </edge>
-      <edge source="ley-168-1980" target="ley-168-1943" id="85" weight="1">
+      <edge source="ley-140-1980" target="ley-2439-1950" id="84" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-168-1980" target="ley-5185-1959" id="86" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-176-1980" target="ley-49-1966" id="87" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-176-1980" target="ley-2439-1950" id="88" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-177-1980" target="ley-5220-1960" id="89" weight="1">
+      <edge source="ley-164-1980" target="ley-5635-1961" id="85" weight="3">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-178-1980" target="ley-5220-1960" id="90" weight="2">
+      <edge source="ley-165-1980" target="ley-165-1964" id="86" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-165-1980" target="ley-5220-1960" id="87" weight="4">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-182-1980" target="ley-659-1944" id="91" weight="4">
+      <edge source="ley-168-1980" target="ley-168-1943" id="88" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-185-1980" target="ley-5220-1960" id="92" weight="2">
+      <edge source="ley-168-1980" target="ley-5185-1959" id="89" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-188-1980" target="ley-675-1944" id="93" weight="2">
-        <attvalues>
-          <attvalue for="2" value="modifica" />
-        </attvalues>
-      </edge>
-      <edge source="ley-188-1980" target="ley-5726-1961" id="94" weight="1">
+      <edge source="ley-176-1980" target="ley-49-1966" id="90" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-190-1980" target="ley-190-1967" id="95" weight="1">
+      <edge source="ley-176-1980" target="ley-2439-1950" id="91" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-190-1980" target="ley-49-1966" id="96" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-190-1980" target="ley-2439-1950" id="97" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-191-1980" target="ley-191-1943" id="98" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-191-1980" target="ley-49-1966" id="99" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-191-1980" target="ley-2439-1950" id="100" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-192-1980" target="ley-49-1966" id="101" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-192-1980" target="ley-2439-1950" id="102" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-193-1980" target="ley-193-1966" id="103" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-193-1980" target="ley-49-1966" id="104" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-193-1980" target="ley-2439-1950" id="105" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-194-1980" target="ley-49-1966" id="106" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-194-1980" target="ley-2439-1950" id="107" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-199-1980" target="ley-199-1966" id="108" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-199-1980" target="ley-5911-1962" id="109" weight="3">
+      <edge source="ley-177-1980" target="ley-5220-1960" id="92" weight="1">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-199-1980" target="ley-193-1966" id="110" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-227-1980" target="ley-227-1940" id="111" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-237-1980" target="ley-237-1943" id="112" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-237-1980" target="ley-5185-1959" id="113" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-299-1980" target="ley-299-1968" id="114" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-70-1980" target="ley-70-1970" id="115" weight="2">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-70-1980" target="ley-169-1975" id="116" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-70-1980" target="ley-3003-1951" id="117" weight="2">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-70-1980" target="ley-227-1940" id="118" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-70-1980" target="ley-715-1944" id="119" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-70-1980" target="ley-595-1941" id="120" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-70-1980" target="ley-125-1939" id="121" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-299-1981" target="ley-221-1971" id="122" weight="2">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-299-1981" target="ley-299-1968" id="123" weight="2">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-4560-1981" target="ley-9-1942" id="124" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-4560-1981" target="ley-2792-1951" id="125" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-4560-1981" target="ley-4560-1956" id="126" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-520-1981" target="ley-520-1920" id="127" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-27-1982" target="ley-5220-1960" id="128" weight="2">
+      <edge source="ley-178-1980" target="ley-5220-1960" id="93" weight="2">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-27-1982" target="ley-750-1977" id="129" weight="1">
+      <edge source="ley-182-1980" target="ley-659-1944" id="94" weight="4">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-299-1982" target="ley-299-1968" id="130" weight="2">
+      <edge source="ley-185-1980" target="ley-5220-1960" id="95" weight="2">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-3-1982" target="ley-3-1978" id="131" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-3-1982" target="ley-49-1966" id="132" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-30-1982" target="ley-49-1966" id="133" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-30-1982" target="ley-2439-1950" id="134" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-39-1982" target="ley-49-1966" id="135" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-39-1982" target="ley-2439-1950" id="136" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-397-1982" target="ley-397-1964" id="137" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-42-1982" target="ley-42-1942" id="138" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-42-1982" target="ley-379-1981" id="139" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-53-1982" target="ley-53-1966" id="140" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-54-1982" target="ley-54-1970" id="141" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-55-1982" target="ley-5220-1960" id="142" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-55-1982" target="ley-917-1978" id="143" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-55-1982" target="ley-55-1965" id="144" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-5577-1982" target="ley-5577-1961" id="145" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-58-1982" target="ley-502-1964" id="146" weight="1">
+      <edge source="ley-188-1980" target="ley-675-1944" id="96" weight="2">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-679-1982" target="ley-679-1934" id="147" weight="1">
+      <edge source="ley-188-1980" target="ley-5726-1961" id="97" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-679-1982" target="ley-2439-1950" id="148" weight="1">
+      <edge source="ley-190-1980" target="ley-190-1967" id="98" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-679-1982" target="ley-49-1966" id="149" weight="1">
+      <edge source="ley-190-1980" target="ley-49-1966" id="99" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-680-1982" target="ley-49-1966" id="150" weight="1">
+      <edge source="ley-190-1980" target="ley-2439-1950" id="100" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-684-1982" target="ley-40-1963" id="151" weight="1">
+      <edge source="ley-191-1980" target="ley-191-1943" id="101" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-687-1982" target="ley-602-1977" id="152" weight="1">
+      <edge source="ley-191-1980" target="ley-49-1966" id="102" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-687-1982" target="ley-675-1944" id="153" weight="4">
-        <attvalues>
-          <attvalue for="2" value="modifica" />
-        </attvalues>
-      </edge>
-      <edge source="ley-687-1982" target="ley-3509-1953" id="154" weight="2">
+      <edge source="ley-191-1980" target="ley-2439-1950" id="103" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-687-1982" target="ley-4848-1958" id="155" weight="1">
+      <edge source="ley-192-1980" target="ley-49-1966" id="104" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-688-1982" target="ley-688-1977" id="156" weight="1">
+      <edge source="ley-192-1980" target="ley-2439-1950" id="105" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-688-1982" target="ley-49-1966" id="157" weight="1">
+      <edge source="ley-193-1980" target="ley-193-1966" id="106" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-688-1982" target="ley-2439-1950" id="158" weight="1">
+      <edge source="ley-193-1980" target="ley-49-1966" id="107" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-693-1982" target="ley-5220-1960" id="159" weight="1">
-        <attvalues>
-          <attvalue for="2" value="modifica" />
-        </attvalues>
-      </edge>
-      <edge source="ley-693-1982" target="ley-693-1944" id="160" weight="1">
+      <edge source="ley-193-1980" target="ley-2439-1950" id="108" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-696-1982" target="ley-87-1965" id="161" weight="1">
-        <attvalues>
-          <attvalue for="2" value="modifica" />
-        </attvalues>
-      </edge>
-      <edge source="ley-696-1982" target="ley-379-1981" id="162" weight="1">
+      <edge source="ley-194-1980" target="ley-49-1966" id="109" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-700-1982" target="ley-700-1974" id="163" weight="1">
+      <edge source="ley-194-1980" target="ley-2439-1950" id="110" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-700-1982" target="ley-49-1966" id="164" weight="1">
+      <edge source="ley-199-1980" target="ley-199-1975" id="111" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-700-1982" target="ley-2439-1950" id="165" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-701-1982" target="ley-5220-1960" id="166" weight="5">
+      <edge source="ley-199-1980" target="ley-5911-1962" id="112" weight="3">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-701-1982" target="ley-701-1944" id="167" weight="1">
+      <edge source="ley-199-1980" target="ley-193-1966" id="113" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-702-1982" target="ley-49-1966" id="168" weight="1">
+      <edge source="ley-227-1980" target="ley-227-1977" id="114" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-702-1982" target="ley-2439-1950" id="169" weight="1">
+      <edge source="ley-237-1980" target="ley-237-1943" id="115" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-706-1982" target="ley-49-1966" id="170" weight="1">
+      <edge source="ley-237-1980" target="ley-5185-1959" id="116" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-740-1982" target="ley-379-1981" id="171" weight="1">
+      <edge source="ley-299-1980" target="ley-299-1968" id="117" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-108-1983" target="ley-1528-1947" id="172" weight="3">
-        <attvalues>
-          <attvalue for="2" value="modifica" />
-        </attvalues>
-      </edge>
-      <edge source="ley-108-1983" target="ley-6118-1982" id="173" weight="1">
+      <edge source="ley-70-1980" target="ley-70-1970" id="118" weight="2">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-108-1983" target="ley-108-1967" id="174" weight="1">
+      <edge source="ley-70-1980" target="ley-169-1975" id="119" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-108-1983" target="ley-6118-1962" id="175" weight="1">
+      <edge source="ley-70-1980" target="ley-3003-1951" id="120" weight="2">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-116-1983" target="ley-116-1980" id="176" weight="1">
+      <edge source="ley-70-1980" target="ley-227-1977" id="121" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-120-1983" target="ley-120-1980" id="177" weight="1">
+      <edge source="ley-70-1980" target="ley-715-1944" id="122" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-129-1983" target="ley-49-1966" id="178" weight="1">
+      <edge source="ley-70-1980" target="ley-595-1941" id="123" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-129-1983" target="ley-2439-1950" id="179" weight="1">
+      <edge source="ley-70-1980" target="ley-125-1939" id="124" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-136-1983" target="ley-142-1971" id="180" weight="1">
-        <attvalues>
-          <attvalue for="2" value="modifica" />
-        </attvalues>
-      </edge>
-      <edge source="ley-138-1983" target="ley-8-1965" id="181" weight="1">
-        <attvalues>
-          <attvalue for="2" value="modifica" />
-        </attvalues>
-      </edge>
-      <edge source="ley-138-1983" target="ley-861-1978" id="182" weight="1">
-        <attvalues>
-          <attvalue for="2" value="modifica" />
-        </attvalues>
-      </edge>
-      <edge source="ley-139-1983" target="ley-96-1963" id="183" weight="2">
+      <edge source="ley-299-1981" target="ley-221-1971" id="125" weight="2">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-139-1983" target="ley-379-1981" id="184" weight="1">
+      <edge source="ley-299-1981" target="ley-299-1968" id="126" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-140-1983" target="ley-3455-1952" id="185" weight="1">
+      <edge source="ley-299-1981" target="ley-299-1966" id="127" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-140-1983" target="ley-40-1963" id="186" weight="1">
-        <attvalues>
-          <attvalue for="2" value="modifica" />
-        </attvalues>
-      </edge>
-      <edge source="ley-140-1983" target="ley-140-1980" id="187" weight="1">
+      <edge source="ley-4560-1981" target="ley-9-1942" id="128" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-145-1983" target="ley-299-1968" id="188" weight="3">
+      <edge source="ley-4560-1981" target="ley-2792-1951" id="129" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-4560-1981" target="ley-4560-1956" id="130" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-520-1981" target="ley-520-1920" id="131" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-27-1982" target="ley-5220-1960" id="132" weight="2">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-145-1983" target="ley-5911-1962" id="189" weight="2">
+      <edge source="ley-27-1982" target="ley-750-1977" id="133" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-145-1983" target="ley-486-1969" id="190" weight="1">
+      <edge source="ley-299-1982" target="ley-299-1968" id="134" weight="2">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-145-1983" target="ley-145-1975" id="191" weight="1">
+      <edge source="ley-3-1982" target="ley-3-1978" id="135" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-145-1983" target="ley-199-1968" id="192" weight="1">
+      <edge source="ley-3-1982" target="ley-49-1966" id="136" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-30-1982" target="ley-30-1979" id="137" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-30-1982" target="ley-49-1966" id="138" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-30-1982" target="ley-2439-1950" id="139" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-39-1982" target="ley-39-1966" id="140" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-39-1982" target="ley-49-1966" id="141" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-39-1982" target="ley-2439-1950" id="142" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-397-1982" target="ley-397-1964" id="143" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-42-1982" target="ley-42-1942" id="144" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-42-1982" target="ley-379-1981" id="145" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-53-1982" target="ley-53-1966" id="146" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-54-1982" target="ley-54-1970" id="147" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-55-1982" target="ley-5220-1960" id="148" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-55-1982" target="ley-917-1978" id="149" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-55-1982" target="ley-55-1965" id="150" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-5577-1982" target="ley-5577-1961" id="151" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-58-1982" target="ley-502-1964" id="152" weight="1">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-146-1983" target="ley-3894-1954" id="193" weight="1">
+      <edge source="ley-679-1982" target="ley-679-1934" id="153" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-146-1983" target="ley-146-1971" id="194" weight="1">
+      <edge source="ley-679-1982" target="ley-2439-1950" id="154" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-151-1983" target="ley-74-1983" id="195" weight="3">
+      <edge source="ley-679-1982" target="ley-49-1966" id="155" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-151-1983" target="ley-5911-1962" id="196" weight="1">
+      <edge source="ley-680-1982" target="ley-49-1966" id="156" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-151-1983" target="ley-170-1971" id="197" weight="1">
+      <edge source="ley-684-1982" target="ley-40-1963" id="157" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-170-1983" target="ley-49-1966" id="198" weight="1">
+      <edge source="ley-684-1982" target="ley-684-1965" id="158" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-170-1983" target="ley-2439-1950" id="199" weight="1">
+      <edge source="ley-687-1982" target="ley-602-1977" id="159" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-171-1983" target="ley-49-1966" id="200" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-176-1983" target="ley-5220-1960" id="201" weight="2">
+      <edge source="ley-687-1982" target="ley-675-1944" id="160" weight="4">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-176-1983" target="ley-176-1980" id="202" weight="1">
+      <edge source="ley-687-1982" target="ley-3509-1953" id="161" weight="2">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-177-1983" target="ley-177-1980" id="203" weight="1">
+      <edge source="ley-687-1982" target="ley-4848-1958" id="162" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-177-1983" target="ley-5220-1960" id="204" weight="1">
+      <edge source="ley-688-1982" target="ley-688-1977" id="163" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-182-1983" target="ley-182-1980" id="205" weight="1">
+      <edge source="ley-688-1982" target="ley-49-1966" id="164" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-182-1983" target="ley-2461-1950" id="206" weight="1">
+      <edge source="ley-688-1982" target="ley-2439-1950" id="165" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-183-1983" target="ley-183-1939" id="207" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-183-1983" target="ley-49-1966" id="208" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-183-1983" target="ley-2439-1950" id="209" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-5577-1983" target="ley-5577-1961" id="210" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-72-1983" target="ley-288-1972" id="211" weight="1">
+      <edge source="ley-693-1982" target="ley-5220-1960" id="166" weight="1">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-72-1983" target="ley-5911-1962" id="212" weight="4">
+      <edge source="ley-693-1982" target="ley-693-1944" id="167" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-696-1982" target="ley-87-1965" id="168" weight="1">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-73-1983" target="ley-299-1968" id="213" weight="1">
+      <edge source="ley-696-1982" target="ley-379-1981" id="169" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-700-1982" target="ley-700-1974" id="170" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-700-1982" target="ley-49-1966" id="171" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-700-1982" target="ley-2439-1950" id="172" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-701-1982" target="ley-5220-1960" id="173" weight="5">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-73-1983" target="ley-79-1970" id="214" weight="1">
+      <edge source="ley-701-1982" target="ley-701-1944" id="174" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-73-1983" target="ley-73-1979" id="215" weight="1">
+      <edge source="ley-702-1982" target="ley-49-1966" id="175" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-74-1983" target="ley-69-1979" id="216" weight="1">
+      <edge source="ley-702-1982" target="ley-2439-1950" id="176" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-74-1983" target="ley-5911-1962" id="217" weight="6">
+      <edge source="ley-706-1982" target="ley-49-1966" id="177" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-74-1983" target="ley-48-1982" id="218" weight="1">
+      <edge source="ley-740-1982" target="ley-379-1981" id="178" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-89-1983" target="ley-5911-1962" id="219" weight="3">
+      <edge source="ley-108-1983" target="ley-1528-1947" id="179" weight="3">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-89-1983" target="ley-193-1966" id="220" weight="2">
+      <edge source="ley-108-1983" target="ley-6118-1982" id="180" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-96-1983" target="ley-96-1931" id="221" weight="1">
+      <edge source="ley-108-1983" target="ley-108-1967" id="181" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-96-1983" target="ley-4315-1955" id="222" weight="3">
+      <edge source="ley-108-1983" target="ley-6118-1962" id="182" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-116-1983" target="ley-116-1980" id="183" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-120-1983" target="ley-120-1980" id="184" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-129-1983" target="ley-49-1966" id="185" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-129-1983" target="ley-2439-1950" id="186" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-136-1983" target="ley-1306-1937" id="187" weight="3">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-99-1983" target="ley-99-1967" id="223" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-99-1983" target="ley-379-1981" id="224" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-188-1984" target="ley-188-1980" id="225" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-190-1984" target="ley-190-1967" id="226" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-190-1984" target="ley-2461-1950" id="227" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-205-1984" target="ley-49-1966" id="228" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-205-1984" target="ley-2439-1950" id="229" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-207-1984" target="codigo-trabajo-1951" id="230" weight="2">
+      <edge source="ley-136-1983" target="ley-142-1971" id="188" weight="1">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-207-1984" target="ley-207-1943" id="231" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-210-1984" target="ley-2254-1950" id="232" weight="2">
+      <edge source="ley-138-1983" target="ley-8-1965" id="189" weight="1">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-213-1984" target="codigo-penal-1884" id="233" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-213-1984" target="ley-855-1935" id="234" weight="1">
-        <attvalues>
-          <attvalue for="2" value="cita" />
-        </attvalues>
-      </edge>
-      <edge source="ley-213-1984" target="ley-4456-1956" id="235" weight="2">
+      <edge source="ley-138-1983" target="ley-861-1978" id="190" weight="1">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-214-1984" target="ley-214-1967" id="236" weight="1">
+      <edge source="ley-139-1983" target="ley-96-1963" id="191" weight="2">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-214-1984" target="ley-5911-1962" id="237" weight="3">
+      <edge source="ley-139-1983" target="ley-379-1981" id="192" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-140-1983" target="ley-3455-1952" id="193" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-140-1983" target="ley-40-1963" id="194" weight="1">
         <attvalues>
           <attvalue for="2" value="modifica" />
         </attvalues>
       </edge>
-      <edge source="ley-218-1984" target="ley-379-1981" id="238" weight="1">
+      <edge source="ley-145-1983" target="ley-299-1968" id="195" weight="3">
+        <attvalues>
+          <attvalue for="2" value="modifica" />
+        </attvalues>
+      </edge>
+      <edge source="ley-145-1983" target="ley-5911-1962" id="196" weight="2">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-218-1984" target="ley-4471-1966" id="239" weight="1">
+      <edge source="ley-145-1983" target="ley-486-1969" id="197" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-218-1984" target="ley-311-1968" id="240" weight="1">
+      <edge source="ley-145-1983" target="ley-145-1975" id="198" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-223-1984" target="ley-223-1940" id="241" weight="1">
+      <edge source="ley-145-1983" target="ley-199-1968" id="199" weight="1">
+        <attvalues>
+          <attvalue for="2" value="modifica" />
+        </attvalues>
+      </edge>
+      <edge source="ley-146-1983" target="ley-3894-1954" id="200" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-224-1984" target="codigo-penal-1884" id="242" weight="2">
+      <edge source="ley-146-1983" target="ley-146-1967" id="201" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-229-1984" target="ley-5220-1960" id="243" weight="2">
+      <edge source="ley-151-1983" target="ley-74-1983" id="202" weight="3">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-229-1984" target="ley-821-1927" id="244" weight="1">
+      <edge source="ley-151-1983" target="ley-5911-1962" id="203" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-249-1984" target="ley-49-1966" id="245" weight="1">
+      <edge source="ley-151-1983" target="ley-170-1971" id="204" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-249-1984" target="ley-2439-1950" id="246" weight="1">
+      <edge source="ley-170-1983" target="ley-170-1971" id="205" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-250-1984" target="ley-250-1943" id="247" weight="1">
+      <edge source="ley-170-1983" target="ley-49-1966" id="206" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-250-1984" target="ley-5235-1959" id="248" weight="1">
+      <edge source="ley-170-1983" target="ley-2439-1950" id="207" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-250-1984" target="ley-5432-1960" id="249" weight="1">
+      <edge source="ley-171-1983" target="ley-171-1971" id="208" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-256-1984" target="ley-257-1984" id="250" weight="1">
+      <edge source="ley-171-1983" target="ley-49-1966" id="209" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-256-1984" target="ley-256-1975" id="251" weight="1">
+      <edge source="ley-176-1983" target="ley-5220-1960" id="210" weight="2">
+        <attvalues>
+          <attvalue for="2" value="modifica" />
+        </attvalues>
+      </edge>
+      <edge source="ley-176-1983" target="ley-176-1980" id="211" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-256-1984" target="ley-379-1981" id="252" weight="1">
+      <edge source="ley-177-1983" target="ley-177-1980" id="212" weight="1">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>
       </edge>
-      <edge source="ley-299-1984" target="ley-299-1968" id="253" weight="4">
+      <edge source="ley-177-1983" target="ley-5220-1960" id="213" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-182-1983" target="ley-182-1980" id="214" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-182-1983" target="ley-2461-1950" id="215" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-183-1983" target="ley-183-1939" id="216" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-183-1983" target="ley-49-1966" id="217" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-183-1983" target="ley-2439-1950" id="218" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-5577-1983" target="ley-5577-1961" id="219" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-72-1983" target="ley-288-1972" id="220" weight="1">
+        <attvalues>
+          <attvalue for="2" value="modifica" />
+        </attvalues>
+      </edge>
+      <edge source="ley-72-1983" target="ley-5911-1962" id="221" weight="4">
+        <attvalues>
+          <attvalue for="2" value="modifica" />
+        </attvalues>
+      </edge>
+      <edge source="ley-73-1983" target="ley-299-1968" id="222" weight="1">
+        <attvalues>
+          <attvalue for="2" value="modifica" />
+        </attvalues>
+      </edge>
+      <edge source="ley-73-1983" target="ley-79-1970" id="223" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-73-1983" target="ley-73-1979" id="224" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-74-1983" target="ley-69-1979" id="225" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-74-1983" target="ley-5911-1962" id="226" weight="6">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-74-1983" target="ley-48-1982" id="227" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-89-1983" target="ley-5911-1962" id="228" weight="3">
+        <attvalues>
+          <attvalue for="2" value="modifica" />
+        </attvalues>
+      </edge>
+      <edge source="ley-89-1983" target="ley-193-1966" id="229" weight="2">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-96-1983" target="ley-96-1931" id="230" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-96-1983" target="ley-4315-1955" id="231" weight="3">
+        <attvalues>
+          <attvalue for="2" value="modifica" />
+        </attvalues>
+      </edge>
+      <edge source="ley-99-1983" target="ley-379-1981" id="232" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-188-1984" target="ley-188-1980" id="233" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-190-1984" target="ley-190-1967" id="234" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-190-1984" target="ley-2461-1950" id="235" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-205-1984" target="ley-49-1966" id="236" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-205-1984" target="ley-2439-1950" id="237" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-207-1984" target="codigo-trabajo-1951" id="238" weight="2">
+        <attvalues>
+          <attvalue for="2" value="modifica" />
+        </attvalues>
+      </edge>
+      <edge source="ley-207-1984" target="ley-207-1943" id="239" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-210-1984" target="ley-2254-1950" id="240" weight="2">
+        <attvalues>
+          <attvalue for="2" value="modifica" />
+        </attvalues>
+      </edge>
+      <edge source="ley-213-1984" target="codigo-penal-1884" id="241" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-213-1984" target="ley-855-1935" id="242" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-213-1984" target="ley-4456-1956" id="243" weight="2">
+        <attvalues>
+          <attvalue for="2" value="modifica" />
+        </attvalues>
+      </edge>
+      <edge source="ley-214-1984" target="ley-214-1967" id="244" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-214-1984" target="ley-5911-1962" id="245" weight="3">
+        <attvalues>
+          <attvalue for="2" value="modifica" />
+        </attvalues>
+      </edge>
+      <edge source="ley-218-1984" target="ley-379-1981" id="246" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-218-1984" target="ley-4471-1966" id="247" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-218-1984" target="ley-311-1968" id="248" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-224-1984" target="codigo-penal-1884" id="249" weight="2">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-229-1984" target="ley-5220-1960" id="250" weight="2">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-229-1984" target="ley-229-1980" id="251" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-229-1984" target="ley-821-1927" id="252" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-249-1984" target="ley-49-1966" id="253" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-249-1984" target="ley-2439-1950" id="254" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-250-1984" target="ley-5235-1959" id="255" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-250-1984" target="ley-5432-1960" id="256" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-256-1984" target="ley-257-1966" id="257" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-256-1984" target="ley-256-1975" id="258" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-256-1984" target="ley-379-1981" id="259" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-257-1984" target="ley-257-1966" id="260" weight="1">
+        <attvalues>
+          <attvalue for="2" value="cita" />
+        </attvalues>
+      </edge>
+      <edge source="ley-299-1984" target="ley-299-1968" id="261" weight="4">
         <attvalues>
           <attvalue for="2" value="cita" />
         </attvalues>

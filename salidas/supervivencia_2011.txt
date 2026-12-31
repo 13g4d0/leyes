@@ -1,0 +1,71 @@
+modificaciones hechas por leyes de presupuesto: 31 | a leyes que no son de presupuesto: 8
+           origen       destino art       dur  evento
+261  ley-243-2017  ley-253-2012  20  1.065024       1
+262   ley-61-2018  ley-253-2012  20  8.002738       0
+351   ley-68-2020   ley-46-2020  12  6.453114       0
+352  ley-222-2020   ley-46-2020   7  6.269678       0
+353  ley-222-2020   ley-46-2020   8  6.269678       0
+354   ley-68-2020   ley-46-2020   9  6.453114       0
+712   ley-68-2020  ley-512-2019   3  0.183436       1
+713  ley-222-2020  ley-512-2019   3  6.269678       0
+
+A: n 917 leyes modificadoras 100 {'': 732, 'ley completa': 141, 'articulo': 44}
+eventos por ley modificada: {('ley-76-2002', 'ley completa'): 110, ('ley-480-2008', 'ley completa'): 20, ('ley-11-1992', 'articulo'): 12, ('ley-659-1944', 'ley completa'): 5, ('ley-479-2008', 'articulo'): 4, ('ley-494-2006', 'articulo'): 4, ('ley-496-2006', 'ley completa'): 4, ('ley-225-2020', 'articulo'): 3, ('ley-189-2011', 'articulo'): 2, ('ley-155-2017', 'articulo'): 2, ('ley-137-2003', 'articulo'): 2, ('ley-340-1998', 'articulo'): 2}
+
+ A1 cualquier final | n 917 eventos 185 | C 0.74
+               HR  ic_inf  ic_sup      p  p_prop_riesgos    n  eventos
+covariate                                                             
+fiscal      0.685   0.182   2.585  0.577           0.771  917      185
+parcial     1.334   0.535   3.328  0.537           0.633  917      185
+edad_ley    1.240   0.972   1.581  0.084           0.088  917      185
+log_n_arts  0.978   0.635   1.506  0.921           0.310  917      185
+
+ A2 solo cambio del artículo | n 917 eventos 44 | C 0.77
+               HR  ic_inf  ic_sup      p  p_prop_riesgos    n  eventos
+covariate                                                             
+fiscal      4.385   2.648   7.262  0.000           0.020  917       44
+parcial     2.051   1.181   3.564  0.011           0.151  917       44
+edad_ley    1.033   0.885   1.206  0.679           0.265  917       44
+log_n_arts  0.711   0.589   0.859  0.000           0.042  917       44
+
+ A3 = A1 sin el Código Procesal Penal | n 806 eventos 74 | C 0.72
+               HR  ic_inf  ic_sup      p  p_prop_riesgos    n  eventos
+covariate                                                             
+fiscal      2.010   0.928   4.353  0.077           0.194  806       74
+parcial     2.355   1.479   3.750  0.000           0.135  806       74
+edad_ley    1.065   0.907   1.249  0.444           0.234  806       74
+log_n_arts  0.768   0.595   0.992  0.043           0.275  806       74
+
+ A4 = A2 sin el Código Tributario | n 861 eventos 32 | C 0.76
+               HR  ic_inf  ic_sup      p  p_prop_riesgos    n  eventos
+covariate                                                             
+fiscal      2.645   1.063   6.584  0.037           0.843  861       32
+parcial     2.104   0.954   4.639  0.065           0.517  861       32
+edad_ley    0.981   0.800   1.203  0.854           0.983  861       32
+log_n_arts  0.698   0.567   0.860  0.001           0.105  861       32
+
+B:                n  eventos  arts
+grupo                          
+ordinaria    182       38  16.5
+presupuesto   16       16  58.5
+simbolica    236        4   8.0
+
+ B1 leyes | n 434 eventos 58 | C 0.84
+                   HR  ic_inf  ic_sup      p  p_prop_riesgos    n  eventos
+covariate                                                                 
+presupuesto    20.673   9.398  45.475  0.000           0.060  434       58
+simbolica       0.137   0.046   0.404  0.000           0.564  434       58
+log_articulos   1.407   1.115   1.777  0.004           0.506  434       58
+
+ B2 leyes sin presupuesto | n 418 eventos 42 | C 0.78
+                  HR  ic_inf  ic_sup      p  p_prop_riesgos    n  eventos
+covariate                                                                
+simbolica      0.150   0.050   0.447  0.001           0.534  418       42
+log_articulos  1.492   1.173   1.897  0.001           0.880  418       42
+
+ B3 = B2 controlando la fuente del texto | n 418 eventos 42 | C 0.78
+                  HR  ic_inf  ic_sup      p  p_prop_riesgos    n  eventos
+covariate                                                                
+simbolica      0.150   0.050   0.449  0.001           0.572  418       42
+log_articulos  1.494   1.175   1.900  0.001           0.810  418       42
+de_lawcodex    1.129   0.345   3.699  0.841           0.164  418       42
