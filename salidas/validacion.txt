@@ -1,0 +1,17 @@
+marcas por ley: {'ley-31-2011': 274, 'ley-253-2012': 16, 'ley-147-2000': 13, 'ley-288-2004': 3, 'ley-175-2007': 1, 'ley-172-2007': 1, 'ley-13-2007': 1}
+marcas DGII (ley, artículo): 351 | de leyes presentes en el corpus: 309
+leyes marcadas ausentes del corpus: ['ley-12-2001', 'ley-173-2007', 'ley-182-2009', 'ley-227-2006', 'ley-3-2004', 'ley-43-1999', 'ley-495-2006', 'ley-557-2005', 'ley-73-2010']
+exhaustividad (recall) sobre leyes presentes: 300/309 = 97%
+no detectadas: [('ley-13-2007', 'ley-11-1992', '150'), ('ley-147-2000', 'ley-11-1992', '337'), ('ley-147-2000', 'ley-11-1992', '348'), ('ley-31-2011', 'ley-479-2008', '163-1'), ('ley-31-2011', 'ley-479-2008', '165-1'), ('ley-31-2011', 'ley-479-2008', '165-2'), ('ley-31-2011', 'ley-479-2008', '188-1'), ('ley-31-2011', 'ley-479-2008', '188-2'), ('ley-31-2011', 'ley-479-2008', '304-1')]
+
+cobertura: leyes modificadoras citadas por terceros que están en el corpus
+          size  mean
+ano                
+<1940       9  0.00
+1940-62    68  0.15
+1963-77    33  0.09
+1978-84     6  0.17
+1985-99     7  0.00
+2000-10    31  0.13
+2011-26    38  0.82
+ausentes 2011+: ['ley-37-2013', 'ley-542-2014', 'ley-52-2023', 'ley-14-2025', 'ley-590-2016', 'ley-30-2026', 'ley-44-2026']

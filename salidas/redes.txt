@@ -1,0 +1,81 @@
+  periodo  leyes_fuente  nodos  aristas  modifica  citas_por_ley  pct_componente_gigante  pct_citas_al_1pct_top
+     todo          1229   2129     4795       637           3.90                    78.7                   29.7
+1940-1962           379    665      471       161           1.24                    28.3                   11.7
+1978-1984           149    277      254        56           1.70                    44.8                   23.2
+2011-2026           512   1067     3584       320           7.00                    98.4                   22.2
+
+ todo
+               id                                 nombre  citada_por  pagerank  intermediacion
+      ley-49-1966               49-66 (modifica la 2439)         167    0.0203          0.0000
+    ley-2439-1950         2439 Nombres de vías y lugares         158    0.0179          0.0000
+    ley-5220-1960              5220 División Territorial         127    0.0237          0.0000
+     ley-176-2007                      176-07 Municipios          94    0.0061          0.0000
+       ley-1-2012 1-12 Estrategia Nacional de Desarrollo          84    0.0037          0.0008
+     ley-423-2006         423-06 Orgánica de Presupuesto          70    0.0039          0.0002
+      ley-11-1992                11-92 Código Tributario          68    0.0045          0.0000
+codigo-penal-1884                    Código Penal (1884)          67    0.0080          0.0000
+       ley-6-2006                   6-06 Crédito Público          64    0.0042          0.0001
+      ley-64-2000                   64-00 Medio Ambiente          63    0.0033          0.0008
+     codigo-civil                           Código Civil          55    0.0049          0.0000
+      ley-41-2008                  41-08 Función Pública          52    0.0023          0.0000
+
+ 1940-1962
+                        id                nombre  citada_por  pagerank  intermediacion
+         codigo-penal-1884   Código Penal (1884)          17    0.0110             0.0
+              codigo-civil          Código Civil          12    0.0108             0.0
+               ley-40-1930               40-1930           7    0.0065             0.0
+           codigo-comercio    Código de Comercio           7    0.0044             0.0
+                ley-9-1942                9-1942           6    0.0040             0.0
+              ley-857-1935              857-1935           6    0.0040             0.0
+codigo-procedimiento-civil Código de Proc. Civil           5    0.0041             0.0
+              ley-125-1939              125-1939           5    0.0056             0.0
+             ley-1472-1938             1472-1938           5    0.0026             0.0
+              ley-821-1927              821-1927           4    0.0033             0.0
+             ley-1841-1948             1841-1948           3    0.0033             0.0
+             ley-1927-1949             1927-1949           3    0.0038             0.0
+
+ 1978-1984
+           id                         nombre  citada_por  pagerank  intermediacion
+  ley-49-1966       49-66 (modifica la 2439)          34    0.0488             0.0
+ley-2439-1950 2439 Nombres de vías y lugares          25    0.0295             0.0
+ley-5220-1960      5220 División Territorial          13    0.0243             0.0
+ley-5911-1962                      5911-1962          11    0.0148             0.0
+ ley-379-1981    379-81 Pensiones del Estado           7    0.0105             0.0
+ ley-299-1968                       299-1968           7    0.0117             0.0
+ ley-193-1966                       193-1966           3    0.0051             0.0
+ ley-190-1967                       190-1967           3    0.0049             0.0
+ley-5185-1959                      5185-1959           3    0.0058             0.0
+ ley-108-1967                       108-1967           3    0.0047             0.0
+ ley-675-1944                       675-1944           2    0.0051             0.0
+   ley-9-1942                         9-1942           2    0.0043             0.0
+
+ 2011-2026
+           id                                 nombre  citada_por  pagerank  intermediacion
+ley-2439-1950         2439 Nombres de vías y lugares         131    0.0297          0.0000
+  ley-49-1966               49-66 (modifica la 2439)         130    0.0294          0.0000
+ ley-176-2007                      176-07 Municipios          94    0.0126          0.0000
+   ley-1-2012 1-12 Estrategia Nacional de Desarrollo          84    0.0076          0.0009
+ ley-423-2006         423-06 Orgánica de Presupuesto          69    0.0073          0.0000
+   ley-6-2006                   6-06 Crédito Público          64    0.0087          0.0000
+  ley-64-2000                   64-00 Medio Ambiente          61    0.0061          0.0000
+  ley-11-1992                11-92 Código Tributario          60    0.0078          0.0000
+  ley-41-2008                  41-08 Función Pública          52    0.0047          0.0000
+ ley-247-2012          247-12 Administración Pública          49    0.0038          0.0003
+  ley-41-2000                          41-00 Cultura          43    0.0084          0.0000
+  ley-76-2002     76-02 Código Procesal Penal (2002)          41    0.0040          0.0000
+
+decretos 2011+
+ destino
+ley-76-2002     426
+ley-247-2012    332
+ley-1-2012      246
+ley-8-1990      214
+ley-344-1943    205
+ley-107-2013    167
+ley-41-2008     161
+ley-340-2006    138
+ley-64-2000     133
+ley-176-2007    127
+ley-379-1981    126
+ley-200-2004    121
+mayor intermediación: [['ley-253-2012', 0.0019226711110943337], ['ley-63-2017', 0.0014819953002708068], ['ley-74-2025', 0.0013593418617465337], ['ley-20-2023', 0.00111954822535379], ['ley-184-2017', 0.000939847968360507], ['ley-47-2025', 0.0009298935157746565], ['ley-1-2012', 0.000910327505999097], ['ley-45-2025', 0.000873944591739164]]
